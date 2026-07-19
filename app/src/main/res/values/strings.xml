@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AI Video Studio</string>
+    <string name="upscale_title">Upscale Video</string>
+    <string name="upscale_subtitle">720p / 1080p / 2K / 4K</string>
+    <string name="colorize_title">Colorize Video</string>
+    <string name="colorize_subtitle">Black &amp; White to Color (AI)</string>
+</resources>
